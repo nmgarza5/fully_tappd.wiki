@@ -30,10 +30,10 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Check-ins/Reviews
 * Any user can view check-ins/reviews. Any logged in user can create a check-in, update the check-in, and delete the 
   check-in without causing a refresh/redirect
-  * `GET /api/beers`
-  * `POST /api/beers`
-  * `PUT /api/beers/:id`
-  * `DELETE /api/beers/:id`
+  * `GET /api/reviews`
+  * `POST /api/reviews`
+  * `PUT /api/reviews/:id`
+  * `DELETE /api/reviews/:id`
 
 ## Favorites
 * Any logged in user can add a beer or brewery to their list of favorites
