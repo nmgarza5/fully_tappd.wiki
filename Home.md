@@ -18,8 +18,5 @@ FullyTappd is based on Untappd and is centered in the San Francisco/Bay Area met
 ## [API Routes](https://github.com/nmgarza5/fullyTappd/wiki)
 * This section will display routes that will call the backend database to render content dynamically.
 
-## [Frontend Routes](https://github.com/nmgarza5/fullyTappd/wiki)
-* This section will display the routes in which users can navigate.
-
 ## [Wireframes](https://github.com/nmgarza5/fullyTappd/wiki)
 * This section will display screenshots to demonstrate the functionality of the site.
