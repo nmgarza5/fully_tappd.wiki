@@ -23,6 +23,3 @@ FullyTappd is based on Untappd and is centered in the San Francisco/Bay Area met
 
 ## [Wireframes](https://github.com/nmgarza5/fullyTappd/wiki)
 * This section will display screenshots to demonstrate the functionality of the site.
-
-## [Redux State](https://github.com/nmgarza5/fullyTappd/wiki)
-* This section will outline the structure of the Redux state for optimal normalization of data.
