@@ -35,16 +35,18 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PUT /api/reviews/:id`
   * `DELETE /api/reviews/:id`
 
-## Favorites
+## Likes
 * Any logged in user can add a beer or brewery to their list of favorites
-  * `POST /api/favorites`
-  * `DELETE /api/favorites/:id`
+  * `POST /api/beer_likes`
+  * `DELETE /api/beer_likes`
+  * `POST /api/brewery_likes`
+  * `DELETE /api/brewery_likes`
 
 ## Profile Page 
 * Users can edit their specific profile page details.
   * `PUT /api/profile/:id`
 
 ## Friendships
-* Any logged in user can add a beer or brewery to their list of favorites
+* Any logged in user can send add or remove a friend
   * `POST /api/friendships`
   * `DELETE /api/friendships/:id`
