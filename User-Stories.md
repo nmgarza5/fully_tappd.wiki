@@ -102,10 +102,10 @@
 - As a logged in user of any kind:
   * I want to be able to delete the details for a check-in/review that I posted
 
-# Favorites
+# Likes
 #### CREATE
 - As a logged in user of any kind:
-  * I want to be able to create a favorite for a beer or brewery
+  * I want to be able to create a like for a beer or brewery
 
 #### READ
 - As a logged in user of any kind:
@@ -113,4 +113,4 @@
 
 #### DELETE
 - As a logged in user of any kind:
-  * I want to be able to delete a favorite for a beer or brewery
+  * I want to be able to delete a like for a beer or brewery
