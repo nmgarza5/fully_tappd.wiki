@@ -90,7 +90,7 @@
 - As a logged in user of any kind:
   * I want to be able to create a new check-in/review for a beer that I enjoyed at a specific location
 
-### READ
+#### READ
 - As a logged in user of any kind:
   * I want to be able to view all check-in/reviews for a beers at various pages throughout the site
 
